@@ -216,3 +216,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Mis reglas personalizadas para este proyecto
+exploracion.py
+.vscode/
+exploracion.ipynb
