@@ -24,7 +24,7 @@ En PS4, Action representa el 18,45% de sus juegos y Action-Adventure el 9,35%. E
 **4. Los lanzamientos tuvieron un pico en 2009 (4.360 juegos) y otro menor en 2014 (2.896).**
 Desde 2021 la cantidad cae fuerte. Esa caída probablemente se deba, en parte, a que los datos más recientes están incompletos, algo que no pude confirmar con este dataset.
 
-![Lanzamientos por año](docs/lanzamientos_por_anio.png)
+![Lanzamientos por año](docs/lanzamientos_por_año.png)
 
 **5. Quiénes publican más desde 2010.**
 Ubisoft (710), Sega (538) y Electronic Arts (527) encabezan la lista. Desde 2014, el podio es Ubisoft (331), Square Enix (322) y Namco Bandai Games (303). Action representa el 16,0% de los juegos publicados desde 2014.
